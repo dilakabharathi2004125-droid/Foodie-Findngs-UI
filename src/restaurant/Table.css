@@ -1,0 +1,14 @@
+.sd{
+    border-collapse: collapse;
+}
+td,th{
+    border: 1px dotted #add;
+    padding: 18px;
+    
+}
+tr{
+    background-color: rgb(133, 194, 173);
+}
+th{
+    background-color: bisque;
+}

@@ -1,0 +1,143 @@
+
+.food {
+  height: 100vh;
+  overflow-y: auto; 
+}
+
+
+.body{
+    background-color:white
+}
+
+.cuisines{
+    margin-left: 564px;
+    
+}
+
+
+.img1{
+    width: 300px;
+    height: 380px;
+    margin-left: 20px;
+    border-radius: 15px;
+}
+.img1:hover{
+    transform:scale(1.1);
+    box-shadow: 3px 3px 5px ;
+    color: black;
+}
+
+.indian{
+    background-color:white;
+    height: 420px;
+    width: 323px;
+    margin-left: 60px;
+}
+
+
+.heading1{
+    margin-left: 143px;
+}
+
+
+
+
+
+.heading2{
+    margin-left: 114px;
+}
+.korean{
+    width: 323px;
+    height: 420px;
+    margin-left: 478px;
+    background-color: white;
+    margin-top: -418px;
+}
+.img2{
+    
+    width: 300px;
+    height: 380px;
+    border-radius: 15px;
+}
+.img2:hover{
+    transform:scale(1.1);
+    box-shadow: 3px 3px 5px ;
+    color: black;
+}
+
+        
+    
+
+
+
+.french{
+    background-color: white;
+    height: 420px;
+    width: 323px;
+    margin-left: 876px;
+    margin-top: -418px;
+}
+.img3{
+    width: 300px;
+    height: 380px;
+    border-radius: 15px;
+}
+.img3:hover{
+    transform:scale(1.1);
+    box-shadow: 3px 3px 5px ;
+    color: black;
+}
+.heading3{
+    margin-left: 112px;
+}
+
+
+.e{
+    margin-left: 564px;
+}
+
+
+.desserts{
+    background-color:white;
+    width: 323px;
+    height: 500px;
+    margin-left: 220px;
+    margin-top: 40px;
+    
+}
+.img4{
+    width: 300px;
+    height: 380px;
+    border-radius: 15px;
+}
+.img4:hover{
+    transform:scale(1.1);
+    box-shadow: 3px 3px 5px ;
+    color: black;
+}
+.heading4{
+    margin-left: 130px;
+}
+
+
+
+.icecream{
+    background-color: white;
+    width: 323px;
+    height: 500px;
+    margin-left: 730px;
+    margin-top: -500px;
+}
+.img5{
+    width: 300px;
+    height: 380px;
+    border-radius: 15px;
+}
+.img5:hover{
+    transform:scale(1.1);
+    box-shadow: 3px 3px 5px ;
+    color: black;
+}
+.heading5{
+    margin-left: 110px;
+}

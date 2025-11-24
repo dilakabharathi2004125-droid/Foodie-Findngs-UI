@@ -1,0 +1,30 @@
+.io{
+    
+    background-color: #f7d4a9;
+    height: 45px;
+    display: flex;
+    align-items: center;
+}
+.ul{
+    list-style: none;
+    display: flex;
+    gap: 50px;
+    float: right;
+    padding-left: 540px;
+    
+}
+.ul li a{
+    
+    text-decoration: none;
+    color: black;
+}
+.ul li:hover{
+    
+    color: rgb(198, 66, 66);
+    transform:scale(1.1);
+}
+.logo{
+    width: 38px;
+    margin-left: 20px;
+    margin-top: 2px;
+}

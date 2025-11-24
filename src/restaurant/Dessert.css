@@ -1,0 +1,189 @@
+
+.a{
+    margin-left: 564px;
+    margin-top: 2px;
+}
+
+
+
+
+
+.biryan{
+    background-color: bisque;
+    width: 300px;
+    height: 520px;
+    margin-left: 60px;
+    border-radius: 10px;
+    margin-top: 8px;
+    cursor: pointer;
+}
+.biryan:hover{
+    transform:scale(1.01);
+    box-shadow: 3px 3px 5px ;
+    
+    
+}
+.biryaniimg{
+    width: 300px;
+    height: 380px;
+    border-radius: 10px;
+    border-color: black;
+    border-width: 5px;
+}
+
+.biryaniheading{
+    margin-left: 11px;
+    margin-top: -1px;
+}
+.p1{
+    margin-left: 250px;
+    margin-top: -42px;
+    font-size: 17px;
+}
+.desc{
+    font-size: 15px;
+    margin-left: 6px;
+}
+.biryanibutton{
+    margin-left: 27px;
+    height: 33px;
+    width: 105px;
+    border-radius: 10px;
+    background-color:  rgb(244, 194, 133);
+    border-color:  rgb(244, 194, 133);
+}
+.biryanibutton:hover{
+    transform:scale(1.10);
+}
+
+.biryanibutton2{
+    height: 33px;
+    width: 105px;
+    border-radius: 10px;
+    margin-left: -33px;
+    margin-top: -3px;
+    background-color:  rgb(244, 194, 133);
+    border-color:  rgb(244, 194, 133);
+}
+.biryanibutton2:hover{
+    transform:scale(1.10);
+}
+
+
+
+.we{
+    height: 33px;
+    width: 95px;
+    margin-left: 200px;
+    margin-top: -30px;
+    background-color:bisque ;
+}
+.bestsellercake{
+    width: 85px;
+    margin-left:115px ;
+    margin-top: -41px;
+    background-color: rgb(244, 194, 133);
+}
+.m{
+    margin-left: 3px;
+}
+
+
+
+
+.dosa{
+    background-color: bisque;
+    width: 323px;
+    height: 520px;
+    margin-left: 472px;
+    margin-top: -518px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+.dosa:hover{
+    transform:scale(1.01);
+    box-shadow: 3px 3px 5px ;
+    
+}
+.dosaimg{
+    width: 323px;
+    height: 380px;
+    border-radius: 15px;
+    
+}
+
+.dosaheading{
+    margin-left: 9px;
+    margin-top: -3px;
+}
+.p2{
+    margin-left: 272px;
+    margin-top: -42px;
+    font-size: 17px;
+}
+.desc2{
+    font-size: 15px;
+    margin-left: 7px;
+}
+.bestsellerdosa{
+    width: 88px;
+    margin-left:62px ;
+    margin-top: -41px;
+    background-color: rgb(244, 194, 133);
+}
+.n{
+    margin-left: 3px;
+}
+
+
+
+
+.vadapov{
+    background-color: bisque;
+    width: 300px;
+    height: 520px;
+    margin-left: 898px;
+    margin-top: -520px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+.vadapov:hover{
+    transform:scale(1.01);
+    box-shadow: 3px 3px 5px ;
+    
+}
+
+.vadapovimg{
+    width: 300px;
+    height: 380px;
+    border-radius: 15px;
+}
+.vadapovheading{
+    margin-left: 9px;
+    margin-top: -3px;
+}
+.p3{
+    margin-top: -42px;
+    font-size: 17px;
+    margin-left: 260px;
+}
+.desc3{
+    margin-left: 6px;
+    font-size: 15px;
+}
+.new{
+    width: 42px;
+    margin-left:94px ;
+    margin-top: -40px;
+    background-color: rgb(244, 194, 133);
+}
+.b{
+    margin-left: 3px;
+}
+
+
+.empty{
+    background-color: white;
+    width: 25px;
+    height: 110px;
+}
